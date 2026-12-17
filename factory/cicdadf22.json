@@ -1,0 +1,16 @@
+{
+	"name": "cicdadf22",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "87ea139a-7b90-4e67-8685-ced8bc705104",
+		"tenantId": "f255daf3-4ee4-4d8a-b371-77f27ce47a12"
+	}
+}
